@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music Recommender — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span class="logo-icon">🎵</span> <span class="logo-text">Music Recommender</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li class="auth-only hidden"><a href="playlist.html">Playlist</a></li>
+        <li class="auth-only hidden"><a href="history.html">History</a></li>
+        <li class="guest-only"><a href="login.html" class="auth-link">Login</a></li>
+        <li class="guest-only"><a href="signup.html" class="auth-btn">Sign Up</a></li>
+        <li class="auth-only hidden"><button id="logoutBtn" class="auth-btn">Logout</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container grid-two">
+    <section class="hero">
+      <h1 class="hero-title">Discover Music<br><span class="hero-subtitle">You'll Love</span></h1>
+      <p class="hero-desc">Search by song, artist, or genre and get AI-powered recommendations</p>
+
+      <div class="search-wrap">
+        <select id="searchType" class="search-select">
+          <option value="song">Song</option>
+          <option value="artist">Artist</option>
+          <option value="genre">Genre</option>
+        </select>
+        <input id="searchInput" class="search-input" type="text" placeholder="Enter search..." />
+        <button id="searchBtn" class="search-btn">Search</button>
+      </div>
+
+      <div class="tag-row">
+        <button class="tag">Pop</button>
+        <button class="tag">Rock</button>
+        <button class="tag">Jazz</button>
+        <button class="tag">Hip-Hop</button>
+      </div>
+
+      <p class="small-muted">Built for your project — responsive and easy to hook up.</p>
+    </section>
+
+    <aside class="preview">
+      <h2 class="preview-title">Samples</h2>
+      <div class="song-grid preview-grid" id="previewList">
+        <!-- placeholders -->
+      </div>
+    </aside>
+  </main>
+
+  
+
+  <script src="js/app.js"></script>
+</body>
+</html>

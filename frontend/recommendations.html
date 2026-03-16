@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music Recommender — Recommendations</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span class="logo-icon">🎵</span> <span class="logo-text">Music Recommender</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="playlist.html">Playlist</a></li>
+        <li><a href="history.html">History</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main 70/30 layout -->
+  <main class="container two-column-layout">
+    <!-- Left: results (70%) -->
+    <section class="results-section main-left">
+      <div class="results-head">
+        <h2 id="resultsTitle"> Your Choice</h2>
+        <div id="resultsQuery" class="small-muted"></div>
+      </div>
+
+      <div id="loading" class="loading">Loading recommendations...</div>
+      <div id="noResults" class="no-results" style="display:none">No results found.</div>
+
+      <div id="resultsList" class="song-grid"></div>
+    </section>
+
+    <!-- Right: related (30%) -->
+    <aside class="related-section main-right">
+      <h3>Related Songs</h3>
+      <div id="relatedList" class="related-list">
+        <p class="small-muted">Play a song to see related recommendations here.</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Sticky footer player -->
+  <div id="playerFooter" class="player-footer" style="display:none">
+    <img id="footerAlbumArt" src="images/cover.png" alt="Album art">
+    <div class="player-info">
+      <strong class="footer-title">Title</strong>
+      <span class="footer-artist">Artist</span>
+    </div>
+    <button id="footerPlayPause" class="footer-btn">▶</button>
+    <div class="time-info">
+      <span id="currentTime">0:00</span> / <span id="totalTime">0:15</span>
+    </div>
+    <progress class="progress" value="0" max="100"></progress>
+  </div>
+
+  <footer class="footer">
+  </footer>
+
+  <script src="js/recommendations.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Music Recommender — Playlist</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="logo"><span class="logo-icon">🎵</span> <span class="logo-text">Music Recommender</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="history.html">History</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2 class="page-title">Your Playlist</h2>
+    <div id="playlist" class="song-grid"></div>
+  </main>
+
+  <div id="playerFooter" class="player-footer" style="display:none">
+    <img id="footerAlbumArt" src="images/cover.png" alt="Album art">
+    <div class="player-info">
+      <strong class="footer-title">Title</strong>
+      <span class="footer-artist">Artist</span>
+    </div>
+    <button id="footerPlayPause" class="footer-btn">▶</button>
+    <div class="time-info">
+      <span id="currentTime">0:00</span> / <span id="totalTime">0:15</span>
+    </div>
+    <progress class="progress" value="0" max="100"></progress>
+  </div>
+
+  <footer class="footer">
+  </footer>
+
+  <script src="js/playlist.js"></script>
+</body>
+</html>

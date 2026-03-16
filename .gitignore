@@ -1,0 +1,11 @@
+node_modules/
+backend/.env
+backend/Complete_Dataset.csv
+backend/big_dataset_with_images.csv
+Model Creation/
+.DS_Store
+*.zip
+*.csv
+*.pkl
+*.h5
+*.pt
